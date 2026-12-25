@@ -1,0 +1,6 @@
+{
+  "name": "EphemeralPing",
+  "description": "Lightweight 24-hour local WhatsApp notification vault with deleted message recovery for Android Go Edition",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core surfaces (Dark) -->
+    <color name="bg_canvas">#FF0D1317</color>
+    <color name="bg_surface">#FF161F25</color>
+    <color name="bg_surface_muted">#FF1E2A32</color>
+    <color name="border_subtle">#FF283640</color>
+
+    <!-- Text hierarchy -->
+    <color name="text_primary">#FFF1F5F9</color>
+    <color name="text_secondary">#FFB0C0CC</color>
+    <color name="text_muted">#FF8496A4</color>
+
+    <!-- Brand teal -->
+    <color name="brand_primary">#FF2DA79F</color>
+    <color name="brand_primary_pressed">#FF238680</color>
+    <color name="brand_tint">#FF123230</color>
+    <color name="brand_border">#FF1F5450</color>
+    <color name="on_brand">#FF062120</color>
+
+    <!-- Status banners -->
+    <color name="status_active_dot">#FF4ADE80</color>
+    <color name="status_active_bg">#FF102A1E</color>
+    <color name="status_active_border">#FF1E4D37</color>
+    <color name="status_active_text">#FF86EFAC</color>
+
+    <color name="status_inactive_dot">#FFFBBF24</color>
+    <color name="status_inactive_bg">#FF2A210D</color>
+    <color name="status_inactive_border">#FF5C4312</color>
+    <color name="status_inactive_text">#FFFCD34D</color>
+
+    <!-- Source badges -->
+    <color name="wa_bg">#FF143123</color>
+    <color name="wa_text">#FF6EE7B7</color>
+    <color name="w4b_bg">#FF142B36</color>
+    <color name="w4b_text">#FF7DD3FC</color>
+
+    <!-- Revoked / deleted message -->
+    <color name="revoked_bg">#FF291416</color>
+    <color name="revoked_border">#FF5E2326</color>
+    <color name="revoked_badge_bg">#FF3F1A1D</color>
+    <color name="revoked_text">#FFFCA5A5</color>
+    <color name="revoked_snapshot_bg">#FF1E1012</color>
+
+    <!-- Expiry pills -->
+    <color name="expiry_bg">#FF1E2931</color>
+    <color name="expiry_text">#FFB0C0CC</color>
+    <color name="expiry_soon_bg">#FF2D210B</color>
+    <color name="expiry_soon_text">#FFFCD34D</color>
+
+    <!-- Destructive action -->
+    <color name="danger_text">#FFFCA5A5</color>
+    <color name="danger_border">#FF5E2326</color>
+    <color name="danger_ripple">#26FCA5A5</color>
+
+    <!-- Ripple & misc -->
+    <color name="ripple_neutral">#1AFFFFFF</color>
+</resources>

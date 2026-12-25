@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">EphemeralPing</string>
+    <string name="header_subtitle">24h local vault • Android Go ready</string>
+    <string name="action_clear_all">Clear All</string>
+    <string name="action_enable_access">Enable</string>
+    <string name="action_open_settings">Settings</string>
+
+    <string name="listener_active_title">Notification access active</string>
+    <string name="listener_active_desc">Monitoring WhatsApp &amp; WA Business</string>
+    <string name="listener_inactive_title">Notification access required</string>
+    <string name="listener_inactive_desc">Enable EphemeralPing to capture alerts</string>
+
+    <string name="capture_notice">Only captures messages that trigger notifications. Messages read while actively inside an open chat may not generate a notification.</string>
+    <string name="stats_format">%1$d saved · %2$d revoked</string>
+    <string name="retention_policy_badge">Auto-purge: 24h</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_whatsapp">WhatsApp</string>
+    <string name="filter_business">Business</string>
+    <string name="filter_revoked">Revoked</string>
+
+    <string name="badge_whatsapp">WA</string>
+    <string name="badge_business">WA Business</string>
+    <string name="badge_revoked_recovered">Deleted · Recovered</string>
+    <string name="badge_revoked_no_snapshot">Deleted · No prior text</string>
+    <string name="label_original_snapshot">Original message:</string>
+    <string name="label_sender_prefix">From %1$s</string>
+    <string name="hint_long_press_copy">Hold to copy</string>
+
+    <string name="empty_title">No messages captured yet</string>
+    <string name="empty_subtitle_inactive">Tap Enable above to grant notification access, then incoming WhatsApp alerts will appear here for 24 hours.</string>
+    <string name="empty_subtitle_active">Incoming WhatsApp and WhatsApp Business alerts will appear here and delete permanently after 24 hours.</string>
+    <string name="empty_subtitle_filtered">No captured messages match the selected filter in the last 24 hours.</string>
+
+    <string name="dialog_clear_title">Clear all captured messages?</string>
+    <string name="dialog_clear_message">This permanently deletes every saved message and deleted-message snapshot from local SQLite storage right now.</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_confirm_clear">Clear All</string>
+
+    <string name="toast_cleared">All captured messages cleared</string>
+    <string name="toast_nothing_to_clear">Vault is already empty</string>
+    <string name="toast_copied">Message copied to clipboard</string>
+    <string name="toast_settings_unavailable">Unable to open notification settings on this device</string>
+    <string name="cd_app_logo">EphemeralPing logo</string>
+    <string name="cd_notice_icon">Capture notice</string>
+    <string name="cd_empty_icon">Empty message vault</string>
+    <string name="cd_revoked_icon">Revoked message alert</string>
+</resources>
